@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 300" fill="none">
+  <!-- Stack of 3 books -->
+  <!-- Book 1 (bottom) -->
+  <rect x="120" y="180" width="220" height="18" rx="2" fill="#B22222" opacity="0.15" stroke="#B22222" stroke-width="1.5"/>
+  <text x="230" y="193" text-anchor="middle" font-size="9" fill="#B22222" font-weight="bold">HSK 1</text>
+  <!-- Book 2 (middle) -->
+  <rect x="140" y="158" width="200" height="18" rx="2" fill="#B8860B" opacity="0.15" stroke="#B8860B" stroke-width="1.5"/>
+  <text x="240" y="171" text-anchor="middle" font-size="9" fill="#B8860B" font-weight="bold">HSK 2</text>
+  <!-- Book 3 (top) -->
+  <rect x="160" y="136" width="180" height="18" rx="2" fill="#B22222" opacity="0.1" stroke="#B22222" stroke-width="1.5"/>
+  <text x="250" y="149" text-anchor="middle" font-size="9" fill="#B22222" font-weight="bold">练习本</text>
+  <!-- Pencil -->
+  <g transform="translate(390, 120) rotate(15)">
+    <rect x="0" y="0" width="8" height="70" rx="2" fill="#E8B84B"/>
+    <polygon points="0,70 8,70 4,85" fill="#F5D6B0"/>
+    <rect x="2" y="65" width="4" height="5" fill="#141414"/>
+  </g>
+  <!-- Decorative circles -->
+  <circle cx="100" cy="130" r="8" fill="#B22222" opacity="0.06"/>
+  <circle cx="350" cy="100" r="12" fill="#B8860B" opacity="0.06"/>
+  <circle cx="130" cy="90" r="5" fill="#B22222" opacity="0.08"/>
+</svg>

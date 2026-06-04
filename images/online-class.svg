@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 300" fill="none">
+  <!-- Laptop -->
+  <rect x="100" y="130" width="300" height="18" rx="4" fill="#141414"/>
+  <path d="M140,148 L250,190 L360,148" fill="none" stroke="#141414" stroke-width="3"/>
+  <!-- Screen -->
+  <rect x="120" y="50" width="260" height="90" rx="6" fill="#FDF8F0" stroke="#B22222" stroke-width="2"/>
+  <!-- Screen content - teaching grid -->
+  <rect x="140" y="65" width="100" height="60" rx="4" fill="#B22222" opacity="0.1"/>
+  <text x="165" y="100" font-family="serif" font-size="28" fill="#B22222" font-weight="bold">你好</text>
+  <!-- Video grid small -->
+  <rect x="260" y="65" width="90" height="60" rx="4" fill="#B8860B" opacity="0.1"/>
+  <circle cx="305" cy="90" r="10" fill="#B22222" opacity="0.3"/>
+  <path d="M300,86 L300,94 M296,90 L304,90" stroke="#B22222" stroke-width="2"/>
+  <!-- Floating elements -->
+  <circle cx="80" cy="60" r="20" fill="#B22222" opacity="0.08"/>
+  <circle cx="420" cy="100" r="15" fill="#B8860B" opacity="0.08"/>
+  <!-- Headphones -->
+  <path d="M390,55 Q410,45 410,70 Q410,90 390,85" fill="none" stroke="#141414" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Stars/decor -->
+  <text x="70" y="200" font-size="20" fill="#B8860B" opacity="0.4">✦</text>
+  <text x="400" y="230" font-size="16" fill="#B22222" opacity="0.3">✦</text>
+</svg>

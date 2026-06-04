@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+  <!-- Background -->
+  <circle cx="100" cy="100" r="95" fill="#FDF8F0" stroke="#E8D5B0" stroke-width="1"/>
+  <!-- Hair -->
+  <ellipse cx="100" cy="58" rx="42" ry="38" fill="#2D1B0E"/>
+  <!-- Face -->
+  <ellipse cx="100" cy="72" rx="32" ry="28" fill="#F5D6C6"/>
+  <!-- Eyes -->
+  <ellipse cx="88" cy="70" rx="4" ry="5" fill="#141414"/>
+  <ellipse cx="112" cy="70" rx="4" ry="5" fill="#141414"/>
+  <circle cx="89" cy="68" r="1.5" fill="white"/>
+  <circle cx="113" cy="68" r="1.5" fill="white"/>
+  <!-- Glasses -->
+  <rect x="78" y="64" width="20" height="14" rx="3" fill="none" stroke="#B22222" stroke-width="2"/>
+  <rect x="102" y="64" width="20" height="14" rx="3" fill="none" stroke="#B22222" stroke-width="2"/>
+  <line x1="98" y1="71" x2="102" y2="71" stroke="#B22222" stroke-width="2"/>
+  <!-- Smile -->
+  <path d="M90,88 Q100,96 110,88" fill="none" stroke="#141414" stroke-width="2" stroke-linecap="round"/>
+  <!-- Body -->
+  <path d="M65,115 L65,180 Q100,190 135,180 L135,115" fill="#B22222"/>
+  <!-- Collar -->
+  <path d="M85,115 L100,135 L115,115" fill="white" opacity="0.9"/>
+</svg>

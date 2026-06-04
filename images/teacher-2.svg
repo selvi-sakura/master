@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+  <!-- Background -->
+  <circle cx="100" cy="100" r="95" fill="#FDF8F0" stroke="#E8D5B0" stroke-width="1"/>
+  <!-- Hair -->
+  <ellipse cx="100" cy="58" rx="40" ry="35" fill="#1A1A2E"/>
+  <!-- Face -->
+  <ellipse cx="100" cy="70" rx="30" ry="26" fill="#F0D5C0"/>
+  <!-- Eyes -->
+  <ellipse cx="88" cy="68" rx="3.5" ry="4.5" fill="#141414"/>
+  <ellipse cx="112" cy="68" rx="3.5" ry="4.5" fill="#141414"/>
+  <circle cx="89" cy="66" r="1.5" fill="white"/>
+  <circle cx="113" cy="66" r="1.5" fill="white"/>
+  <!-- Smile -->
+  <path d="M92,84 Q100,90 108,84" fill="none" stroke="#141414" stroke-width="2" stroke-linecap="round"/>
+  <!-- Body -->
+  <path d="M65,110 L65,180 Q100,190 135,180 L135,110" fill="#B8860B"/>
+  <!-- Tie -->
+  <path d="M95,110 L100,130 L105,110 L100,100 Z" fill="#B22222"/>
+</svg>

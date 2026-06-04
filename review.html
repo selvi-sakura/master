@@ -1,0 +1,803 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IndoPanda AI — Full Site Review (All Pages)</title>
+  <meta name="robots" content="noindex">
+
+  <link rel="stylesheet" href="css/style.css">
+
+  <style>
+    /* Review-page specific */
+    .review-nav {
+      position: sticky;
+      top: 0;
+      z-index: 200;
+      background: var(--color-gray-900);
+      color: var(--color-white);
+      padding: var(--space-sm) 0;
+      font-size: 0.8rem;
+      overflow-x: auto;
+      white-space: nowrap;
+    }
+    .review-nav__inner {
+      max-width: var(--container-wide);
+      margin: 0 auto;
+      padding: 0 var(--space-lg);
+      display: flex;
+      gap: var(--space-sm);
+      align-items: center;
+    }
+    .review-nav__label {
+      font-weight: 700;
+      color: var(--color-gold);
+      margin-right: var(--space-md);
+      font-size: 0.85rem;
+    }
+    .review-nav a {
+      color: var(--color-gray-400);
+      font-size: 0.8rem;
+      padding: 4px 10px;
+      border-radius: var(--radius-xs);
+      transition: background var(--transition-fast);
+    }
+    .review-nav a:hover {
+      background: var(--color-gray-700);
+      color: var(--color-white);
+    }
+
+    /* Page divider */
+    .page-divider {
+      border: none;
+      border-top: 3px solid var(--color-red);
+      margin: 0;
+      position: relative;
+    }
+    .page-divider__label {
+      display: inline-block;
+      background: var(--color-red);
+      color: var(--color-white);
+      font-family: var(--font-heading);
+      font-size: 0.85rem;
+      font-weight: 700;
+      padding: 0.3rem 1rem;
+      border-radius: 0 0 var(--radius-sm) var(--radius-sm);
+      position: relative;
+      top: -1px;
+    }
+
+    /* Keep original nav hidden except first one? No — hide all site-navs and use review-nav instead */
+    .site-nav { display: none; }
+    /* Keep the first site-nav for context on the Home section? 
+       Actually let's show site-nav only on the first section to give the feel */
+    #page-home .site-nav { display: block; position: relative; border-bottom: 1px solid var(--color-gray-200); }
+    .site-footer { display: none; }
+
+    /* Adjust spacing for stacked pages */
+    .hero { padding-top: var(--space-xl); }
+
+    /* Mini divider between sections within a page */
+    .page-end {
+      padding: var(--space-xl) 0;
+      text-align: center;
+      border-top: 1px dashed var(--color-gray-300);
+      margin-top: var(--space-lg);
+      color: var(--color-gray-400);
+      font-size: 0.85rem;
+    }
+
+    /* Breadcrumb in review: hide except keep context */
+    .breadcrumb { display: none; }
+
+    /* Make cta-banner distinct at page boundaries */
+    .cta-banner + .page-divider {
+      margin-top: 0;
+    }
+
+    /* Coba-gratis benefits list dots */
+    .trial-benefits li {
+      position: relative;
+      padding-left: 1.25rem;
+    }
+    .trial-benefits li::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 0.55em;
+      width: 6px;
+      height: 6px;
+      background: var(--color-red);
+      border-radius: 50%;
+    }
+  </style>
+</head>
+<body>
+
+<!-- ====== REVIEW NAVIGATION ====== -->
+<nav class="review-nav" aria-label="Navigasi halaman review">
+  <div class="review-nav__inner">
+    <span class="review-nav__label">REVIEW ALL PAGES ↓</span>
+    <a href="#page-home">1. Home</a>
+    <a href="#page-hsk1">2. HSK 1</a>
+    <a href="#page-hsk2">3. HSK 2</a>
+    <a href="#page-layanan">4. Layanan</a>
+    <a href="#page-kontak">5. Kontak</a>
+    <a href="#page-coba">6. Coba Gratis</a>
+  </div>
+</nav>
+
+<!-- ================================================================================== -->
+<!-- PAGE 1: HOME                                                                       -->
+<!-- ================================================================================== -->
+
+<div id="page-home">
+
+  <nav class="site-nav" role="navigation" aria-label="Navigasi utama">
+    <div class="site-nav__inner">
+      <a href="/" class="site-nav__brand">
+        <span class="site-nav__brand-icon">
+          <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+            <circle cx="14" cy="8" r="6" stroke="#B22222" stroke-width="2.5" fill="none"/>
+            <circle cx="8" cy="15" r="4" stroke="#B22222" stroke-width="2.5" fill="none"/>
+            <circle cx="20" cy="15" r="4" stroke="#B22222" stroke-width="2.5" fill="none"/>
+            <circle cx="14" cy="20" r="5" stroke="#B22222" stroke-width="2.5" fill="none"/>
+            <ellipse cx="14" cy="9.5" rx="3" ry="2.5" fill="#B22222"/>
+          </svg>
+        </span>
+        IndoPanda
+      </a>
+      <ul class="site-nav__links open" role="menubar" style="display:flex; position:static; box-shadow:none; border:none; padding:0; flex-direction:row;">
+        <li role="none"><a href="#" class="active" role="menuitem">Beranda</a></li>
+        <li role="none"><a href="#" role="menuitem">Layanan</a></li>
+        <li role="none"><a href="#" role="menuitem">HSK 1</a></li>
+        <li role="none"><a href="#" role="menuitem">HSK 2</a></li>
+        <li role="none"><a href="#" role="menuitem">Kontak</a></li>
+        <li role="none" class="site-nav__cta"><a href="#" class="btn btn--primary">Coba Gratis</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="container">
+      <div class="hero__inner">
+        <div class="hero__content">
+          <h1>Kursus HSK 1 &amp; 2 Online —<br>Latihan Pribadi, Dibimbing Guru,<br>Dibantu AI</h1>
+          <p>
+            Kelas online untuk pemula Indonesia. Setiap latihan disusun oleh guru profesional
+            dan disesuaikan dengan kemajuan kamu — bukan template yang sama untuk semua orang.
+            Fokus lulus ujian, bukan cuma hafal kosakata.
+          </p>
+          <div class="hero__actions">
+            <a href="#" class="btn btn--primary btn--lg">Coba Kelas Gratis</a>
+            <a href="https://wa.me/6281213010103" class="btn btn--outline btn--lg" target="_blank" rel="noopener">Tanya via WhatsApp</a>
+          </div>
+        </div>
+        <div class="hero__visual">
+          <div class="hero__visual-inner" aria-hidden="true">学</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="social-proof">
+    <div class="container">
+      <div class="social-proof__grid">
+        <div class="social-proof__item">
+          <div class="social-proof__number">253+</div>
+          <div class="social-proof__label">siswa telah dikirim ke Tiongkok<br>melalui program beasiswa</div>
+        </div>
+        <div class="social-proof__item">
+          <div class="social-proof__number">2.356+</div>
+          <div class="social-proof__label">pendaftaran ujian HSK dan HSKK<br>telah kami bantu</div>
+        </div>
+        <div class="social-proof__item">
+          <div class="social-proof__number">442+</div>
+          <div class="social-proof__label">pelajar aktif belajar Mandarin<br>bersama kami saat ini</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container container--standard">
+      <div class="section__header section__header--center">
+        <h2>Latihan yang Mengerti Kemajuan Kamu</h2>
+        <p>Bukan latihan template yang sama untuk semua siswa. Di IndoPanda, guru dan AI bekerja bersama menyusun latihan yang pas untuk kamu.</p>
+      </div>
+      <div class="card-grid card-grid--2" style="margin-top: var(--space-xl);">
+        <div class="card-feature card-feature--gold">
+          <div class="card-feature__icon" aria-hidden="true">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><circle cx="16" cy="10" r="7" stroke="#B8860B" stroke-width="2.5"/><path d="M3 26c0-7 6-13 13-13s13 6 13 13" stroke="#B8860B" stroke-width="2.5" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Guru profesional merancang latihan</h3>
+          <p>Guru kami adalah pengajar Mandarin berpengalaman yang mengerti pola kesalahan umum pemula Indonesia. Mereka menyusun soal, memilih materi bacaan, dan menentukan target harian — bukan algoritma.</p>
+        </div>
+        <div class="card-feature">
+          <div class="card-feature__icon" aria-hidden="true">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><rect x="3" y="5" width="26" height="22" rx="3" stroke="#B22222" stroke-width="2.5"/><line x1="9" y1="14" x2="23" y2="14" stroke="#B22222" stroke-width="2" stroke-linecap="round"/><line x1="9" y1="19" x2="19" y2="19" stroke="#B22222" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <h3>AI menyesuaikan latihan secara personal</h3>
+          <p>Setelah guru menetapkan struktur pembelajaran, sistem AI menyesuaikan tingkat kesulitan, mengulang materi yang belum kamu kuasai, dan menambah variasi soal — sehingga kamu tidak buang waktu mengulang hal yang sudah dikuasai.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--alt">
+    <div class="container">
+      <div class="section__header section__header--center">
+        <h2>Pilih Program Sesuai Level Kamu</h2>
+        <p>Dua jalur belajar yang jelas — dari nol sampai siap ujian. Pilih sesuai target kamu.</p>
+      </div>
+      <div class="card-grid card-grid--2" style="gap: var(--space-xl);">
+        <div class="card-h">
+          <div class="card-h__image" aria-hidden="true">一</div>
+          <div class="card-h__body">
+            <h3>HSK 1 — Mulai dari Nol</h3>
+            <p>150 kosakata, pengenalan Pinyin dan nada, karakter dasar. Dirancang untuk kamu yang belum pernah belajar Mandarin sebelumnya.</p>
+            <a href="#page-hsk1" class="card-h__link">Lihat materi HSK 1 →</a>
+          </div>
+        </div>
+        <div class="card-h">
+          <div class="card-h__image" aria-hidden="true">二</div>
+          <div class="card-h__body">
+            <h3>HSK 2 — Lanjut ke 300 Kata</h3>
+            <p>300 kosakata, percakapan sederhana, tata bahasa dasar. Untuk kamu yang sudah lulus HSK 1 atau punya dasar Mandarin.</p>
+            <a href="#page-hsk2" class="card-h__link">Lihat materi HSK 2 →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section__header section__header--center">
+        <h2>Kata Mereka yang Sudah Lulus</h2>
+        <p>Bukan rating bintang — ini cerita nyata dari siswa yang mulai dari nol dan lulus ujian.</p>
+      </div>
+      <div class="card-grid card-grid--2" style="margin-top: var(--space-xl);">
+        <div class="testimonial-card">
+          <p class="testimonial-card__quote">Saya mulai dari nol banget — nggak tahu satu huruf pun. Dalam 8 minggu ikut kelas grup HSK 1, saya lulus dengan nilai 187 dari 200. Latihan yang disesuaikan tiap minggu bikin saya ngerti bagian mana yang masih lemah.</p>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar" aria-hidden="true">RA</div>
+            <div><div class="testimonial-card__name">Rina A.</div><div class="testimonial-card__detail">Mahasiswi, Jakarta — Lulus HSK 1 dalam 8 minggu</div></div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <p class="testimonial-card__quote">Awalnya ragu karena sudah coba aplikasi belajar sendiri tapi stuck. Ternyata beda banget kalau ada guru yang kasih feedback langsung. AI-nya bantu saya latihan listening ekstra, dan setelah 12 minggu saya lulus HSK 2.</p>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar" aria-hidden="true">DP</div>
+            <div><div class="testimonial-card__name">Dimas P.</div><div class="testimonial-card__detail">Karyawan swasta, Surabaya — Lulus HSK 2 dalam 12 minggu</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-banner">
+    <div class="container">
+      <h2>Siap Coba Kelas Gratis?</h2>
+      <p>Daftar sekarang, ikuti sesi percobaan tanpa biaya, dan rasakan sendiri bagaimana latihan yang disesuaikan bisa mempercepat belajar kamu.</p>
+      <a href="#page-coba" class="btn btn--primary btn--lg">Coba Kelas Gratis</a>
+      <a href="https://wa.me/6281213010103" class="btn btn--whatsapp btn--lg" target="_blank" rel="noopener">Tanya via WhatsApp</a>
+    </div>
+  </section>
+
+  <div class="page-end">↑ PAGE 1 of 6: HOME — scroll down for HSK 1 ↓</div>
+</div>
+
+<!-- ================================================================================== -->
+<hr class="page-divider">
+<div style="padding: var(--space-md) var(--space-lg);"><span class="page-divider__label">PAGE 2: HSK 1 OVERVIEW</span></div>
+
+<!-- PAGE 2: HSK 1 OVERVIEW                                                             -->
+<!-- ================================================================================== -->
+
+<div id="page-hsk1">
+  <header class="page-header">
+    <div class="container container--standard">
+      <h1>Apa Itu HSK 1? Panduan Lengkap untuk Pemula Indonesia</h1>
+      <p>HSK 1 adalah level pertama dalam ujian kemampuan Bahasa Mandarin standar internasional. Untuk pemula yang ingin <strong>belajar HSK 1 dari nol</strong>, halaman ini menjelaskan format ujian, sistem penilaian, daftar kosakata, dan strategi belajar — semua dalam Bahasa Indonesia yang mudah dipahami.</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="section section--tight">
+      <div class="container container--standard">
+        <h2>Format Ujian HSK 1</h2>
+        <p>Ujian HSK 1 terdiri dari dua bagian: <strong>Listening (mendengarkan)</strong> dan <strong>Reading (membaca)</strong>. Tidak ada bagian menulis (writing) di level ini. Seluruh soal menggunakan Pinyin — kamu tidak perlu menghafal karakter Hanzi untuk lulus HSK 1.</p>
+        <table class="compare-table" style="margin-top: var(--space-lg);">
+          <thead><tr><th>Bagian</th><th>Jumlah Soal</th><th>Durasi</th><th>Skor Maks</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Listening</strong></td><td>20 soal</td><td>±15 menit</td><td>100 poin</td></tr>
+            <tr><td><strong>Reading</strong></td><td>20 soal</td><td>±20 menit</td><td>100 poin</td></tr>
+            <tr style="font-weight:600;"><td>Total</td><td>40 soal</td><td>±35 menit</td><td>200 poin</td></tr>
+          </tbody>
+        </table>
+        <div class="info-box" style="margin-top: var(--space-lg);">
+          <p><strong>Nilai kelulusan:</strong> 120 poin dari total 200 (60%). Skor 120–200 dinyatakan lulus. Tidak ada pembagian grade — lulus atau tidak lulus.</p>
+        </div>
+        <h3 style="margin-top: var(--space-xl);">Jenis Soal Listening</h3>
+        <p>Kamu akan mendengarkan rekaman audio (setiap rekaman diputar dua kali) dan memilih gambar atau jawaban yang sesuai. Soal listening HSK 1 menguji kemampuan kamu mengenali kata dan frasa pendek — bukan percakapan panjang.</p>
+        <h3 style="margin-top: var(--space-lg);">Jenis Soal Reading</h3>
+        <p>Soal membaca HSK 1 menguji apakah kamu bisa mencocokkan kalimat pendek dengan gambar, mengisi kata yang hilang dalam kalimat, dan menjawab pertanyaan sederhana berdasarkan teks pendek ber-Pinyin.</p>
+      </div>
+    </section>
+
+    <section class="section section--alt section--tight">
+      <div class="container container--standard">
+        <h2>150 Kosakata HSK 1 — Apa Saja yang Harus Dikuasai?</h2>
+        <p>Standar New HSK 3.0 menetapkan <strong>150 kosakata</strong> untuk level 1. Kosakata ini dibagi ke dalam beberapa kategori utama:</p>
+        <div class="card-grid card-grid--3" style="margin-top: var(--space-lg);">
+          <div class="card-feature"><h3>Kata Ganti &amp; Sapaan</h3><p>我 (wǒ — saya), 你 (nǐ — kamu), 他 (tā — dia), 我们 (wǒmen — kami), 老师 (lǎoshī — guru)</p></div>
+          <div class="card-feature"><h3>Angka &amp; Waktu</h3><p>一 sampai 十, 今天 (jīntiān — hari ini), 明天 (míngtiān — besok), 现在 (xiànzài — sekarang)</p></div>
+          <div class="card-feature"><h3>Kata Kerja Dasar</h3><p>看 (kàn — melihat), 吃 (chī — makan), 喝 (hē — minum), 去 (qù — pergi), 买 (mǎi — membeli)</p></div>
+          <div class="card-feature"><h3>Kata Sifat Umum</h3><p>好 (hǎo — baik), 大 (dà — besar), 小 (xiǎo — kecil), 多 (duō — banyak), 热 (rè — panas)</p></div>
+          <div class="card-feature"><h3>Kata Benda Sehari-hari</h3><p>书 (shū — buku), 水 (shuǐ — air), 饭 (fàn — nasi), 家 (jiā — rumah), 学校 (xuéxiào — sekolah)</p></div>
+          <div class="card-feature"><h3>Partikel &amp; Struktur</h3><p>的 (de), 了 (le), 吗 (ma), 不 (bù), 很 (hěn) — dasar struktur kalimat Mandarin</p></div>
+        </div>
+        <p style="margin-top: var(--space-lg);"><a href="#" class="btn btn--outline">Lihat Daftar 150 Kosakata HSK 1 Lengkap →</a></p>
+      </div>
+    </section>
+
+    <section class="section section--tight">
+      <div class="container container--standard">
+        <h2>Bagaimana IndoPanda Membantu Kamu Lulus HSK 1</h2>
+        <p>Belajar sendiri dengan aplikasi sering bikin stuck — kamu tidak tahu bagian mana yang masih lemah. Di IndoPanda, metode kami menggabungkan dua kekuatan:</p>
+        <div class="card-grid card-grid--2" style="margin-top: var(--space-lg);">
+          <div class="card-feature card-feature--gold"><h3>Kelas Online 6–12 Minggu</h3><p>Program Fast Track Mandarin — kelas grup atau privat via Zoom/Google Meet. 3–4 sesi per minggu, masing-masing 90 menit. Guru memberikan feedback langsung pada pelafalan, nada, dan pemahaman kamu.</p></div>
+          <div class="card-feature"><h3>Latihan AI yang Disesuaikan</h3><p>Di luar jam kelas, sistem AI kami menyusun latihan tambahan yang fokus pada area yang belum kamu kuasai. Kalau listening kamu masih lemah, sistem otomatis memberi lebih banyak drill mendengarkan — tanpa kamu perlu atur sendiri.</p></div>
+        </div>
+        <p style="margin-top: var(--space-lg);">Hasilnya: kamu tidak cuma hafal kata, tapi benar-benar siap menghadapi soal ujian.</p>
+      </div>
+    </section>
+
+    <section class="section section--alt section--tight">
+      <div class="container container--standard">
+        <h2>Pelajari Lebih Lanjut</h2>
+        <ul style="list-style:none; margin-top:var(--space-md); display:grid; gap:var(--space-sm);">
+          <li><a href="#" style="font-weight:600;">→ Apa Itu HSK 1? Format Ujian, Nilai &amp; Cara Lulus</a></li>
+          <li><a href="#" style="font-weight:600;">→ 150 Kosakata HSK 1 Lengkap (New HSK 3.0)</a></li>
+          <li><a href="#" style="font-weight:600;">→ Latihan Soal HSK 1 — Simulasi Ujian Online</a></li>
+          <li><a href="#" style="font-weight:600;">→ Cara Belajar HSK 1 dari Nol dalam 6 Minggu</a></li>
+          <li><a href="#" style="font-weight:600;">→ HSK 1 vs HSK 2: Apa Bedanya?</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section--tight">
+      <div class="container container--narrow">
+        <h2>Pertanyaan yang Sering Diajukan tentang HSK 1</h2>
+        <div class="faq-list" style="margin-top: var(--space-lg);">
+          <div class="faq-item">
+            <button class="faq-item__question" aria-expanded="false">Apakah HSK 1 harus pakai karakter Hanzi?<svg class="faq-item__icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"/></svg></button>
+            <div class="faq-item__answer"><div class="faq-item__answer-inner">Tidak. Ujian HSK 1 seluruhnya menggunakan Pinyin, jadi kamu tidak perlu menghafal karakter Hanzi untuk lulus. Namun, di IndoPanda kami tetap memperkenalkan karakter dasar sejak awal sebagai persiapan ke HSK 2 — karena di HSK 2, Pinyin mulai dikurangi.</div></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-item__question" aria-expanded="false">Apakah ada ujian HSK 1 online di Indonesia?<svg class="faq-item__icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"/></svg></button>
+            <div class="faq-item__answer"><div class="faq-item__answer-inner">Ya, sejak 2023 ujian HSK sudah tersedia dalam format online (HSK iBT — Internet-Based Test) di beberapa pusat ujian di Indonesia seperti Jakarta, Surabaya, Bandung, dan Medan. IndoPanda membantu siswa mendaftar ujian HSK dan HSKK — kamu cukup fokus belajar, urusan administrasi kami bantu.</div></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-item__question" aria-expanded="false">Berapa biaya ujian HSK 1 di Indonesia?<svg class="faq-item__icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"/></svg></button>
+            <div class="faq-item__answer"><div class="faq-item__answer-inner">Biaya ujian HSK 1 berkisar antara Rp150.000 hingga Rp250.000 tergantung pusat ujian dan format (kertas atau online). Biaya ini di luar biaya kursus. IndoPanda akan menginformasikan biaya terkini saat kamu mendaftar ujian melalui kami.</div></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-item__question" aria-expanded="false">Kalau lulus HSK 1, apakah bisa langsung lanjut HSK 2?<svg class="faq-item__icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"/></svg></button>
+            <div class="faq-item__answer"><div class="faq-item__answer-inner">Tentu. HSK 1 dan HSK 2 adalah ujian terpisah — kamu tidak wajib lulus HSK 1 dulu untuk mendaftar HSK 2. Namun, kami menyarankan untuk lulus HSK 1 terlebih dahulu agar fondasi kamu kuat sebelum menghadapi 300 kosakata di HSK 2. Banyak siswa kami yang langsung mengambil paket HSK 1+2 sekaligus.</div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-banner">
+      <div class="container">
+        <h2>Siap Mulai Belajar HSK 1?</h2>
+        <p>Daftar kelas gratis sekarang dan lihat sendiri bagaimana metode latihan yang disesuaikan bisa membantu kamu lulus lebih cepat.</p>
+        <a href="#page-coba" class="btn btn--primary btn--lg">Coba Kelas Gratis</a>
+        <a href="https://wa.me/6281213010103" class="btn btn--whatsapp btn--lg" target="_blank" rel="noopener">Tanya via WhatsApp</a>
+      </div>
+    </section>
+  </main>
+
+  <div class="page-end">↑ PAGE 2 of 6: HSK 1 OVERVIEW — scroll down for HSK 2 ↓</div>
+</div>
+
+<!-- ================================================================================== -->
+<hr class="page-divider">
+<div style="padding: var(--space-md) var(--space-lg);"><span class="page-divider__label">PAGE 3: HSK 2 OVERVIEW</span></div>
+
+<!-- PAGE 3: HSK 2 OVERVIEW                                                             -->
+<!-- ================================================================================== -->
+
+<div id="page-hsk2">
+  <header class="page-header">
+    <div class="container container--standard">
+      <h1>Apa Itu HSK 2? Panduan Lengkap Format, Kosakata &amp; Cara Lulus</h1>
+      <p>HSK 2 adalah level kedua ujian kemampuan Bahasa Mandarin — jembatan dari pemula menuju percakapan dasar. Untuk kamu yang ingin <strong>lulus HSK 2 untuk pemula</strong>, halaman ini merangkum format ujian, 300 kosakata yang wajib dikuasai, dan strategi belajar yang terbukti efektif.</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="section section--tight">
+      <div class="container container--standard">
+        <h2>Format Ujian HSK 2</h2>
+        <p>Ujian HSK 2 memiliki dua bagian seperti HSK 1, tetapi dengan jumlah soal lebih banyak dan tingkat kesulitan yang lebih tinggi. <strong>Perbedaan utama:</strong> di HSK 2, Pinyin tidak lagi ditampilkan di seluruh soal Reading — kamu harus mulai membaca karakter Hanzi secara langsung.</p>
+        <table class="compare-table" style="margin-top: var(--space-lg);">
+          <thead><tr><th>Bagian</th><th>Jumlah Soal</th><th>Durasi</th><th>Skor Maks</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Listening</strong></td><td>35 soal</td><td>±25 menit</td><td>100 poin</td></tr>
+            <tr><td><strong>Reading</strong></td><td>25 soal</td><td>±25 menit</td><td>100 poin</td></tr>
+            <tr style="font-weight:600;"><td>Total</td><td>60 soal</td><td>±50 menit</td><td>200 poin</td></tr>
+          </tbody>
+        </table>
+        <div class="info-box" style="margin-top: var(--space-lg);"><p><strong>Nilai kelulusan:</strong> 120 poin dari total 200. Tidak ada bagian writing (menulis) di level ini — writing baru muncul di HSK 3.</p></div>
+        <h3 style="margin-top: var(--space-xl);">Jenis Soal Listening HSK 2</h3>
+        <p>Listening HSK 2 terdiri dari 4 bagian: mencocokkan gambar dengan kalimat pendek, memilih jawaban yang benar dari dialog singkat, dan memahami pertanyaan berdasarkan rekaman percakapan dua orang. Kecepatan bicara sedikit lebih cepat dari HSK 1.</p>
+        <h3 style="margin-top: var(--space-lg);">Jenis Soal Reading HSK 2</h3>
+        <p>Bagian Reading mencakup: mencocokkan kalimat dengan gambar (Pinyin masih ada di sini), mengisi kata yang hilang dalam dialog pendek, dan menjawab pertanyaan dari teks pendek. Di dua bagian terakhir, Pinyin sudah dihilangkan — kamu membaca Hanzi langsung.</p>
+      </div>
+    </section>
+
+    <section class="section section--alt section--tight">
+      <div class="container container--standard">
+        <h2>300 Kosakata HSK 2 — Dari 150 ke 300 Kata</h2>
+        <p>HSK 2 mencakup seluruh <strong>150 kosakata HSK 1</strong> ditambah <strong>150 kosakata baru</strong>. Artinya, kalau kamu sudah lulus HSK 1, kamu hanya perlu mempelajari 150 kata tambahan.</p>
+        <div class="card-grid card-grid--3" style="margin-top: var(--space-lg);">
+          <div class="card-feature"><h3>Kata Keterangan Waktu &amp; Frekuensi</h3><p>已经 (yǐjīng — sudah), 还 (hái — masih), 就 (jiù — segera), 再 (zài — lagi), 每 (měi — setiap)</p></div>
+          <div class="card-feature"><h3>Kata Kerja Lanjutan</h3><p>告诉 (gàosù — memberitahu), 给 (gěi — memberi), 送 (sòng — mengirim), 帮助 (bāngzhù — membantu)</p></div>
+          <div class="card-feature"><h3>Kata Penghubung</h3><p>因为 (yīnwèi — karena), 所以 (suǒyǐ — jadi), 但是 (dànshì — tetapi), 虽然 (suīrán — meskipun)</p></div>
+          <div class="card-feature"><h3>Kata Sifat Tambahan</h3><p>快 (kuài — cepat), 慢 (màn — lambat), 远 (yuǎn — jauh), 新 (xīn — baru), 对 (duì — benar)</p></div>
+          <div class="card-feature"><h3>Kata Benda Baru</h3><p>公司 (gōngsī — perusahaan), 孩子 (háizi — anak), 问题 (wèntí — masalah), 意思 (yìsi — arti)</p></div>
+          <div class="card-feature"><h3>Struktur Kalimat</h3><p>Penggunaan 比 (bǐ — perbandingan), 过 (guò — pengalaman), 正在 (zhèngzài — sedang), 得 (de — pelengkap)</p></div>
+        </div>
+        <p style="margin-top: var(--space-lg);"><a href="#" class="btn btn--outline">Lihat 300 Kosakata HSK 2 Lengkap →</a></p>
+      </div>
+    </section>
+
+    <section class="section section--tight">
+      <div class="container container--standard">
+        <h2>Cara IndoPanda Membantu Kamu Lulus HSK 2</h2>
+        <p>Naik dari 150 ke 300 kosakata bukan cuma soal jumlah — kamu juga harus mulai membaca Hanzi tanpa Pinyin. Ini titik di mana banyak siswa merasa stuck kalau belajar sendiri.</p>
+        <div class="card-grid card-grid--2" style="margin-top: var(--space-lg);">
+          <div class="card-feature card-feature--gold"><h3>Kelas Online dengan Guru Berpengalaman</h3><p>Program HSK 2 kami berdurasi 8–12 minggu (grup) atau fleksibel (privat). Guru melatih kamu membaca Hanzi secara bertahap — tidak langsung lepas Pinyin sekaligus, tapi dikurangi perlahan seiring kemajuan kamu.</p></div>
+          <div class="card-feature"><h3>Latihan Reading Tanpa Pinyin</h3><p>Sistem AI kami akan menyesuaikan porsi Pinyin dalam latihan Reading kamu. Semakin sering kamu menjawab benar, semakin sedikit Pinyin yang ditampilkan — sampai akhirnya kamu membaca Hanzi penuh dengan percaya diri.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt section--tight">
+      <div class="container container--standard">
+        <h2>Panduan Pendukung HSK 2</h2>
+        <ul style="list-style:none; margin-top:var(--space-md); display:grid; gap:var(--space-sm);">
+          <li><a href="#" style="font-weight:600;">→ Apa Itu HSK 2? Format Ujian, Nilai &amp; Cara Lulus</a></li>
+          <li><a href="#" style="font-weight:600;">→ 300 Kosakata HSK 2 Lengkap (New HSK 3.0)</a></li>
+          <li><a href="#" style="font-weight:600;">→ Latihan Soal HSK 2 — Simulasi Ujian Online</a></li>
+          <li><a href="#" style="font-weight:600;">→ Tips Lulus HSK 2 untuk Pemula Total</a></li>
+          <li><a href="#" style="font-weight:600;">→ Naik Level: Dari HSK 2 ke HSK 3</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section--tight">
+      <div class="container container--narrow">
+        <h2>Pertanyaan Umum tentang HSK 2</h2>
+        <div class="faq-list" style="margin-top: var(--space-lg);">
+          <div class="faq-item">
+            <button class="faq-item__question" aria-expanded="false">Apakah HSK 2 masih pakai Pinyin?<svg class="faq-item__icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"/></svg></button>
+            <div class="faq-item__answer"><div class="faq-item__answer-inner">Sebagian. Di bagian Listening (35 soal), Pinyin masih disediakan. Di bagian Reading, 10 soal pertama masih memiliki Pinyin, tetapi 15 soal terakhir sudah sepenuhnya Hanzi — kamu harus membaca karakter secara langsung. Inilah perbedaan terbesar dari HSK 1.</div></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-item__question" aria-expanded="false">Kalau saya baru mulai dari nol, berapa lama sampai bisa lulus HSK 2?<svg class="faq-item__icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"/></svg></button>
+            <div class="faq-item__answer"><div class="faq-item__answer-inner">Dari nol mutlak (belum tahu Mandarin sama sekali), mayoritas siswa kami lulus HSK 2 dalam 12–16 minggu dengan kelas intensif grup (3–4 sesi/minggu). Untuk kelas privat dengan jadwal lebih fleksibel, biasanya 16–20 minggu. Kuncinya adalah konsistensi — belajar 3–4 kali seminggu jauh lebih efektif daripada 1 kali seminggu.</div></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-item__question" aria-expanded="false">Apa manfaat lulus HSK 2?<svg class="faq-item__icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"/></svg></button>
+            <div class="faq-item__answer"><div class="faq-item__answer-inner">Sertifikat HSK 2 menunjukkan kamu mampu berkomunikasi dalam situasi dasar sehari-hari — seperti memperkenalkan diri, berbelanja, atau menanyakan arah. Di Indonesia, HSK 2 sudah menjadi nilai tambah di CV untuk posisi yang membutuhkan Mandarin dasar. Untuk melanjutkan ke beasiswa studi di Tiongkok, kamu umumnya butuh minimal HSK 4 — jadi HSK 2 adalah langkah pertama yang penting.</div></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-item__question" aria-expanded="false">Apakah sertifikat HSK 2 berlaku seumur hidup?<svg class="faq-item__icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"/></svg></button>
+            <div class="faq-item__answer"><div class="faq-item__answer-inner">Tidak. Sertifikat HSK berlaku selama 2 tahun sejak tanggal ujian. Untuk keperluan akademik (melamar beasiswa atau universitas), hasil ujian biasanya harus masih dalam masa berlaku. Jadi, rencanakan waktu ujianmu sesuai dengan target kamu — misalnya, ambil HSK 2 sekitar 6–12 bulan sebelum mendaftar program yang mensyaratkan sertifikat tersebut.</div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-banner">
+      <div class="container">
+        <h2>Siap Lanjut ke HSK 2?</h2>
+        <p>Ikuti kelas gratis dan rasakan bagaimana latihan bertahap — dari Pinyin sampai Hanzi penuh — membangun kepercayaan diri kamu dalam membaca Mandarin.</p>
+        <a href="#page-coba" class="btn btn--primary btn--lg">Coba Kelas Gratis</a>
+        <a href="https://wa.me/6281213010103" class="btn btn--whatsapp btn--lg" target="_blank" rel="noopener">Tanya via WhatsApp</a>
+      </div>
+    </section>
+  </main>
+
+  <div class="page-end">↑ PAGE 3 of 6: HSK 2 OVERVIEW — scroll down for Layanan ↓</div>
+</div>
+
+<!-- ================================================================================== -->
+<hr class="page-divider">
+<div style="padding: var(--space-md) var(--space-lg);"><span class="page-divider__label">PAGE 4: LAYANAN (SERVICES)</span></div>
+
+<!-- PAGE 4: LAYANAN                                                                     -->
+<!-- ================================================================================== -->
+
+<div id="page-layanan">
+  <header class="page-header">
+    <div class="container container--standard">
+      <h1>Kursus Mandarin HSK 1 &amp; 2 Online — Kelas AI + Guru Profesional</h1>
+      <p>Program belajar Mandarin untuk pemula Indonesia. Pilih kelas grup dengan jadwal tetap atau kelas privat yang fleksibel — semua dilengkapi latihan berbasis AI yang disesuaikan dengan kemajuan kamu.</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="section section--tight">
+      <div class="container">
+        <h2 style="margin-bottom: var(--space-xl);">Program yang Tersedia</h2>
+        <div class="card-h" style="margin-bottom: var(--space-xl);">
+          <div class="card-h__image" aria-hidden="true">一</div>
+          <div class="card-h__body">
+            <h3>Kelas Mandarin HSK 1 Online — Mulai dari Nol</h3>
+            <p>Program 6–12 minggu untuk pemula total. Kamu akan belajar Pinyin, 4 nada dasar, 150 kosakata, dan struktur kalimat sederhana — semua dengan bimbingan langsung dari guru dan latihan tambahan yang disesuaikan AI.</p>
+            <p style="font-size:0.9rem; color:var(--color-gray-500);">3–4 sesi per minggu × 90 menit ● Tersedia kelas grup dan privat ● Target: lulus HSK 1</p>
+            <a href="#" class="card-h__link">Detail Program HSK 1 →</a>
+          </div>
+        </div>
+        <div class="card-h" style="margin-bottom: var(--space-xl);">
+          <div class="card-h__image" aria-hidden="true">二</div>
+          <div class="card-h__body">
+            <h3>Kelas Mandarin HSK 2 Online — Lanjut ke 300 Kata</h3>
+            <p>Program 8–12 minggu untuk kamu yang sudah punya dasar. Fokus pada membaca Hanzi tanpa Pinyin, 300 kosakata, dan percakapan sehari-hari yang lebih kompleks.</p>
+            <p style="font-size:0.9rem; color:var(--color-gray-500);">3–4 sesi per minggu × 90 menit ● Tersedia kelas grup dan privat ● Target: lulus HSK 2</p>
+            <a href="#" class="card-h__link">Detail Program HSK 2 →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt section--tight">
+      <div class="container container--standard">
+        <h2 style="margin-bottom: var(--space-lg);">Kelas Grup vs Kelas Privat</h2>
+        <p style="margin-bottom: var(--space-lg);">Dua format belajar — satu tujuan: kamu lulus HSK dengan percaya diri. Pilih yang paling cocok dengan gaya belajar dan jadwal kamu.</p>
+        <table class="compare-table">
+          <thead><tr><th style="width:25%;">Aspek</th><th style="width:37.5%;">Kelas Grup (Public)</th><th style="width:37.5%;">Kelas Privat</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Jumlah siswa</strong></td><td>4–10 orang per kelas</td><td>1-on-1 dengan guru</td></tr>
+            <tr><td><strong>Jadwal</strong></td><td>3–4 kali seminggu, jadwal tetap</td><td>Fleksibel — kamu tentukan sendiri</td></tr>
+            <tr><td><strong>Durasi program</strong></td><td>6–12 minggu (intensif)</td><td>Sesuai kebutuhan dan kecepatan kamu</td></tr>
+            <tr><td><strong>Keunggulan</strong></td><td>Belajar bersama teman, diskusi kelompok, lebih terjangkau</td><td>Materi sepenuhnya disesuaikan, jadwal fleksibel, progres lebih personal</td></tr>
+            <tr><td><strong>Cocok untuk</strong></td><td>Pelajar dan mahasiswa dengan jadwal teratur</td><td>Profesional muda dengan jam kerja padat atau kebutuhan spesifik</td></tr>
+            <tr><td><strong>AI + latihan personal</strong></td><td>✓ Termasuk</td><td>✓ Termasuk</td></tr>
+          </tbody>
+        </table>
+        <p style="margin-top: var(--space-lg);"><a href="#" class="btn btn--outline">Baca Perbandingan Lengkap: Privat vs Grup →</a></p>
+      </div>
+    </section>
+
+    <section class="section section--tight">
+      <div class="container container--standard">
+        <h2 style="margin-bottom: var(--space-lg);">Guru yang Akan Membimbing Kamu</h2>
+        <p style="margin-bottom: var(--space-xl);">Belajar dari pengajar yang sudah berpengalaman membimbing ratusan siswa Indonesia dari nol sampai lulus HSK.</p>
+        <div class="card-grid card-grid--2">
+          <div class="card-feature">
+            <div style="display:flex; align-items:center; gap:var(--space-md); margin-bottom:var(--space-md);">
+              <div class="testimonial-card__avatar" style="width:56px;height:56px;font-size:1.25rem;" aria-hidden="true">LY</div>
+              <div><div style="font-weight:700;font-size:1.1rem;">Laoshi Li Yuan</div><div style="font-size:0.85rem;color:var(--color-gray-500);">Pengajar Senior Mandarin</div></div>
+            </div>
+            <p style="font-size:0.95rem;">Lulusan S2 Pendidikan Bahasa Mandarin, Universitas Negeri di Tiongkok. Berpengalaman mengajar lebih dari 7 tahun — khusus membimbing siswa Indonesia dari level pemula hingga mahir. Menguasai Bahasa Indonesia secara fasih, sehingga bisa menjelaskan konsep sulit dalam bahasa yang kamu pahami.</p>
+          </div>
+          <div class="card-feature">
+            <div style="display:flex; align-items:center; gap:var(--space-md); margin-bottom:var(--space-md);">
+              <div class="testimonial-card__avatar" style="width:56px;height:56px;font-size:1.25rem;" aria-hidden="true">WR</div>
+              <div><div style="font-weight:700;font-size:1.1rem;">Laoshi Wang Rui</div><div style="font-size:0.85rem;color:var(--color-gray-500);">Pengajar HSK &amp; Persiapan Ujian</div></div>
+            </div>
+            <p style="font-size:0.95rem;">Spesialis persiapan ujian HSK 1–3 dengan rekam jejak kelulusan siswa di atas 90%. Metode mengajarnya fokus pada strategi ujian — mengerti pola soal, manajemen waktu, dan teknik mendengarkan yang efektif. Juga fasih berbahasa Indonesia.</p>
+          </div>
+        </div>
+        <p style="margin-top:var(--space-lg);font-size:0.9rem;color:var(--color-gray-500);">Semua guru IndoPanda adalah penutur asli (native speaker) Bahasa Mandarin dengan sertifikasi mengajar resmi. Mereka telah membimbing lebih dari 2.356 pendaftaran ujian HSK dan HSKK.</p>
+      </div>
+    </section>
+
+    <section class="section section--alt section--tight">
+      <div class="container container--standard">
+        <h2 style="margin-bottom: var(--space-lg);">Cara Mulai Belajar</h2>
+        <ol style="display:grid; gap:var(--space-md); list-style:none;">
+          <li style="display:flex; gap:var(--space-md); align-items:flex-start;">
+            <span style="font-family:var(--font-heading);font-size:2rem;font-weight:900;color:var(--color-red);line-height:1;flex-shrink:0;" aria-hidden="true">01</span>
+            <div><strong style="font-size:1.05rem;">Hubungi kami via WhatsApp</strong><p style="margin:var(--space-xs) 0 0;font-size:0.95rem;color:var(--color-gray-600);">Ceritakan level kamu saat ini dan target belajar. Tim kami akan merekomendasikan program yang paling sesuai — tanpa biaya konsultasi.</p></div>
+          </li>
+          <li style="display:flex; gap:var(--space-md); align-items:flex-start;">
+            <span style="font-family:var(--font-heading);font-size:2rem;font-weight:900;color:var(--color-gold);line-height:1;flex-shrink:0;" aria-hidden="true">02</span>
+            <div><strong style="font-size:1.05rem;">Ikuti kelas percobaan gratis</strong><p style="margin:var(--space-xs) 0 0;font-size:0.95rem;color:var(--color-gray-600);">Satu sesi penuh tanpa biaya. Rasakan sendiri metode pengajaran, interaksi dengan guru, dan bagaimana latihan AI bekerja untuk kamu.</p></div>
+          </li>
+          <li style="display:flex; gap:var(--space-md); align-items:flex-start;">
+            <span style="font-family:var(--font-heading);font-size:2rem;font-weight:900;color:var(--color-red);line-height:1;flex-shrink:0;" aria-hidden="true">03</span>
+            <div><strong style="font-size:1.05rem;">Mulai program &amp; kejar target HSK</strong><p style="margin:var(--space-xs) 0 0;font-size:0.95rem;color:var(--color-gray-600);">Setelah cocok, pilih paket kelas (grup atau privat) dan mulai belajar sesuai jadwal. Latihan AI akan menyesuaikan materi berdasarkan kemajuan kamu setiap minggu.</p></div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="cta-banner">
+      <div class="container">
+        <h2>Siap Mulai?</h2>
+        <p>Tidak perlu ragu — coba dulu kelas gratis dan lihat apakah metode kami cocok untuk kamu. Konsultasi awal juga gratis, tanpa komitmen.</p>
+        <a href="#page-coba" class="btn btn--primary btn--lg">Coba Kelas Gratis</a>
+        <a href="https://wa.me/6281213010103" class="btn btn--whatsapp btn--lg" target="_blank" rel="noopener">Tanya via WhatsApp</a>
+      </div>
+    </section>
+  </main>
+
+  <div class="page-end">↑ PAGE 4 of 6: LAYANAN — scroll down for Kontak ↓</div>
+</div>
+
+<!-- ================================================================================== -->
+<hr class="page-divider">
+<div style="padding: var(--space-md) var(--space-lg);"><span class="page-divider__label">PAGE 5: KONTAK (CONTACT)</span></div>
+
+<!-- PAGE 5: KONTAK                                                                      -->
+<!-- ================================================================================== -->
+
+<div id="page-kontak">
+  <header class="page-header">
+    <div class="container container--standard">
+      <h1>Hubungi IndoPanda</h1>
+      <p>Punya pertanyaan soal kursus, ingin konsultasi level, atau butuh bantuan daftar ujian HSK? Kami siap bantu — via WhatsApp atau email. Gratis, tanpa komitmen.</p>
+    </div>
+  </header>
+
+  <main>
+    <div class="container" style="display:grid; grid-template-columns:1fr 1fr; gap:var(--space-2xl); padding-bottom:var(--space-2xl);">
+      <div>
+        <div style="background:var(--color-gray-50);border:1px solid var(--color-gray-200);border-radius:var(--radius-md);padding:var(--space-xl);margin-bottom:var(--space-xl);">
+          <h2 style="margin-bottom:var(--space-sm);">Via WhatsApp</h2>
+          <p style="margin-bottom:var(--space-md);">Saluran utama kami. Kirim pesan kapan saja — rata-rata kami balas dalam 1 jam di jam kerja (Senin–Sabtu, 09:00–20:00 WIB).</p>
+          <a href="https://wa.me/6281213010103" class="btn btn--whatsapp btn--lg" target="_blank" rel="noopener" style="width:100%;">Chat via WhatsApp: +62 812-1301-0103</a>
+          <p style="margin-top:var(--space-md);font-size:0.85rem;color:var(--color-gray-500);">Kamu juga bisa scan QR code dari halaman utama indopanda.co.id untuk langsung terhubung.</p>
+        </div>
+        <div class="info-box">
+          <p><strong>Butuh layanan lengkap?</strong> IndoPanda menyediakan lebih dari sekadar kursus HSK — termasuk konsultasi beasiswa, studi ke Tiongkok, dan pelatihan perusahaan. Kunjungi situs utama kami di <a href="https://indopanda.co.id" target="_blank" rel="noopener">indopanda.co.id</a>.</p>
+        </div>
+      </div>
+      <div>
+        <div style="background:var(--color-white);border:1px solid var(--color-gray-200);border-radius:var(--radius-md);padding:var(--space-xl);">
+          <h2 style="margin-bottom:var(--space-sm);">Kirim Pesan via Email</h2>
+          <p style="margin-bottom:var(--space-lg);">Alternatif jika kamu lebih nyaman lewat email. Kami akan membalas dalam 1×24 jam kerja.</p>
+          <form class="contact-form" action="#" method="POST">
+            <div class="form-group"><label for="rv-name">Nama lengkap</label><input type="text" id="rv-name" name="name" required placeholder="Nama kamu"></div>
+            <div class="form-group"><label for="rv-email">Email</label><input type="email" id="rv-email" name="email" required placeholder="email@contoh.com"></div>
+            <div class="form-group"><label for="rv-subject">Topik</label><select id="rv-subject" name="subject"><option value="">Pilih topik pesan</option><option value="info-kursus">Info kursus HSK 1 atau HSK 2</option><option value="coba-gratis">Daftar kelas percobaan gratis</option><option value="daftar-ujian">Bantuan daftar ujian HSK/HSKK</option><option value="lainnya">Pertanyaan lainnya</option></select></div>
+            <div class="form-group"><label for="rv-message">Pesan</label><textarea id="rv-message" name="message" required placeholder="Ceritakan kebutuhan atau pertanyaan kamu..."></textarea></div>
+            <button type="submit" class="btn btn--primary" style="width:100%;">Kirim Pesan</button>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <section class="section section--alt section--tight">
+      <div class="container container--narrow">
+        <h2 style="margin-bottom:var(--space-lg);">Pertanyaan yang Sering Ditanyakan</h2>
+        <div class="faq-list">
+          <div class="faq-item">
+            <button class="faq-item__question" aria-expanded="false">Apakah konsultasi awal dikenakan biaya?<svg class="faq-item__icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"/></svg></button>
+            <div class="faq-item__answer"><div class="faq-item__answer-inner">Tidak. Konsultasi awal via WhatsApp atau email sepenuhnya gratis dan tanpa komitmen apa pun. Kamu bisa bertanya tentang level yang cocok, durasi program, jadwal kelas, atau hal lain yang ingin kamu ketahui sebelum memutuskan.</div></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-item__question" aria-expanded="false">Jam berapa tim IndoPanda bisa dihubungi?<svg class="faq-item__icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"/></svg></button>
+            <div class="faq-item__answer"><div class="faq-item__answer-inner">Tim kami tersedia Senin–Sabtu, pukul 09:00–20:00 WIB. Kamu tetap bisa mengirim pesan di luar jam kerja — kami akan membalas secepatnya di jam kerja berikutnya. Rata-rata waktu balas via WhatsApp adalah 1 jam, dan via email maksimal 1×24 jam kerja.</div></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-item__question" aria-expanded="false">Bagaimana cara daftar ujian HSK lewat IndoPanda?<svg class="faq-item__icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"/></svg></button>
+            <div class="faq-item__answer"><div class="faq-item__answer-inner">Hubungi kami via WhatsApp dan beri tahu level HSK yang ingin kamu ambil, kota tempat kamu ingin ujian, dan periode yang kamu inginkan. Tim kami akan membantu proses pendaftaran, termasuk memilih pusat ujian terdekat dan mengurus administrasi. Kami sudah membantu lebih dari 2.356 pendaftaran ujian HSK dan HSKK.</div></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-item__question" aria-expanded="false">Apakah IndoPanda juga menangani beasiswa studi ke Tiongkok?<svg class="faq-item__icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"/></svg></button>
+            <div class="faq-item__answer"><div class="faq-item__answer-inner">Ya — tapi layanan itu tersedia melalui situs utama kami di indopanda.co.id. Situs ini (selvlearn.com) fokus pada kursus HSK 1 dan HSK 2 untuk pemula. Untuk konsultasi beasiswa, studi S1/S2/S3 di Tiongkok, dan pelatihan perusahaan, silakan kunjungi <a href="https://indopanda.co.id">indopanda.co.id</a> atau tanyakan langsung via WhatsApp.</div></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-item__question" aria-expanded="false">Berapa biaya kursus HSK 1 atau HSK 2?<svg class="faq-item__icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"/></svg></button>
+            <div class="faq-item__answer"><div class="faq-item__answer-inner">Kami tidak mempublikasikan harga secara umum karena biaya disesuaikan dengan format kelas (grup/privat), durasi program, dan paket yang kamu pilih. Model kami adalah konsultasi dulu — gratis — baru kami berikan rekomendasi dan rincian biaya yang sesuai. Hubungi WhatsApp kami untuk informasi lebih lanjut.</div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="page-end">↑ PAGE 5 of 6: KONTAK — scroll down for Coba Gratis ↓</div>
+</div>
+
+<!-- ================================================================================== -->
+<hr class="page-divider">
+<div style="padding: var(--space-md) var(--space-lg);"><span class="page-divider__label">PAGE 6: COBA GRATIS (FREE TRIAL — No Nav)</span></div>
+
+<!-- PAGE 6: COBA GRATIS                                                                  -->
+<!-- ================================================================================== -->
+
+<div id="page-coba" style="background: var(--color-white); padding: var(--space-3xl) 0;">
+  <div style="max-width:36rem;margin:0 auto;padding:0 var(--space-lg);">
+
+    <div style="text-align:center;margin-bottom:var(--space-2xl);">
+      <span style="display:inline-flex;align-items:center;gap:var(--space-sm);font-family:var(--font-heading);font-size:1.35rem;font-weight:800;color:var(--color-gray-900);margin-bottom:var(--space-xs);">
+        <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true" style="vertical-align:middle;">
+          <circle cx="14" cy="8" r="6" stroke="#B22222" stroke-width="2.5" fill="none"/>
+          <circle cx="8" cy="15" r="4" stroke="#B22222" stroke-width="2.5" fill="none"/>
+          <circle cx="20" cy="15" r="4" stroke="#B22222" stroke-width="2.5" fill="none"/>
+          <circle cx="14" cy="20" r="5" stroke="#B22222" stroke-width="2.5" fill="none"/>
+          <ellipse cx="14" cy="9.5" rx="3" ry="2.5" fill="#B22222"/>
+        </svg>
+        IndoPanda
+      </span>
+    </div>
+
+    <div style="text-align:center;">
+      <h1 style="font-size:clamp(1.75rem,4vw,2.5rem);margin-bottom:var(--space-md);line-height:1.25;">Coba Kelas Mandarin Gratis —<br>Satu Sesi Penuh, Tanpa Biaya</h1>
+      <p style="font-size:1.1rem;color:var(--color-gray-600);margin-bottom:var(--space-xl);line-height:1.7;">Rasakan sendiri bagaimana latihan berbasis AI dan bimbingan guru profesional bisa membantu kamu belajar Mandarin lebih cepat. Kelas percobaan untuk HSK 1 atau HSK 2 — pilih sesuai level kamu.</p>
+    </div>
+
+    <div style="background:var(--color-gray-50);border:1px solid var(--color-gray-200);border-radius:var(--radius-md);padding:var(--space-lg);margin-bottom:var(--space-xl);">
+      <h2 style="font-size:1rem;font-weight:700;margin-bottom:var(--space-sm);color:var(--color-gray-700);text-align:center;">Yang kamu dapatkan di kelas percobaan:</h2>
+      <ul class="trial-benefits" style="list-style:none;display:grid;gap:var(--space-xs);">
+        <li style="font-size:0.95rem;color:var(--color-gray-700);">Satu sesi kelas penuh (90 menit) bersama guru profesional — via Zoom atau Google Meet</li>
+        <li style="font-size:0.95rem;color:var(--color-gray-700);">Materi yang sudah disesuaikan dengan level kamu (pemula total atau punya dasar)</li>
+        <li style="font-size:0.95rem;color:var(--color-gray-700);">Kesempatan tanya jawab langsung dengan guru — bukan chatbot</li>
+        <li style="font-size:0.95rem;color:var(--color-gray-700);">Akses ke contoh latihan AI yang akan kamu gunakan selama program</li>
+        <li style="font-size:0.95rem;color:var(--color-gray-700);">Rekomendasi program yang cocok setelah sesi selesai</li>
+      </ul>
+    </div>
+
+    <div style="display:flex;justify-content:center;gap:var(--space-xl);padding:var(--space-lg) 0;border-top:1px solid var(--color-gray-200);border-bottom:1px solid var(--color-gray-200);margin-bottom:var(--space-xl);flex-wrap:wrap;">
+      <div style="text-align:center;"><div style="font-family:var(--font-heading);font-size:1.5rem;font-weight:900;color:var(--color-red);line-height:1.1;">253+</div><div style="font-size:0.8rem;color:var(--color-gray-500);">siswa dikirim ke Tiongkok</div></div>
+      <div style="text-align:center;"><div style="font-family:var(--font-heading);font-size:1.5rem;font-weight:900;color:var(--color-red);line-height:1.1;">2.356+</div><div style="font-size:0.8rem;color:var(--color-gray-500);">pendaftaran HSK/HSKK</div></div>
+      <div style="text-align:center;"><div style="font-family:var(--font-heading);font-size:1.5rem;font-weight:900;color:var(--color-red);line-height:1.1;">442+</div><div style="font-size:0.8rem;color:var(--color-gray-500);">pelajar aktif</div></div>
+    </div>
+
+    <div style="text-align:center;margin-bottom:var(--space-lg);">
+      <a href="https://wa.me/6281213010103?text=Halo%2C%20saya%20ingin%20coba%20kelas%20gratis%20Mandarin%20HSK" class="btn btn--whatsapp btn--lg" target="_blank" rel="noopener" style="width:100%;max-width:24rem;padding:0.95rem 1.5rem;font-size:1.1rem;">Daftar Kelas Gratis via WhatsApp</a>
+    </div>
+
+    <div style="text-align:center;font-size:0.85rem;color:var(--color-gray-400);margin-top:var(--space-md);">
+      Gratis · Tanpa komitmen · <a href="https://indopanda.co.id" target="_blank" rel="noopener" style="color:var(--color-gray-400);text-decoration:underline;">indopanda.co.id</a>
+    </div>
+
+  </div>
+  <div class="page-end">↑ PAGE 6 of 6: COBA GRATIS — END OF REVIEW</div>
+</div>
+
+<!-- ====== REVIEW FOOTER ====== -->
+<footer class="site-footer" style="display:block;">
+  <div class="container">
+    <div class="site-footer__grid">
+      <div>
+        <div class="site-footer__brand">IndoPanda</div>
+        <p>Mempercepat lahirnya talenta Mandarin berdaya saing internasional dari Indonesia. Bagian dari <a href="https://indopanda.co.id" target="_blank" rel="noopener">IndoPanda</a>.</p>
+        <p style="font-style:italic;color:var(--color-gold);">中文改变命运 — Mandarin mengubah takdir</p>
+      </div>
+      <div>
+        <h4>Program</h4>
+        <ul class="site-footer__links">
+          <li><a href="#page-hsk1">HSK 1 — Mulai dari Nol</a></li>
+          <li><a href="#page-hsk2">HSK 2 — Lanjut ke 300 Kata</a></li>
+          <li><a href="#page-layanan">Semua Layanan</a></li>
+          <li><a href="#page-coba">Coba Kelas Gratis</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Hubungi Kami</h4>
+        <ul class="site-footer__links">
+          <li><a href="https://wa.me/6281213010103" target="_blank" rel="noopener">WhatsApp: +62 812-1301-0103</a></li>
+          <li><a href="#page-kontak">Kirim Pesan</a></li>
+          <li><a href="https://indopanda.co.id" target="_blank" rel="noopener">indopanda.co.id →</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="site-footer__bottom">
+      <p>&copy; 2022–2026 IndoPanda. Berdiri sejak 24 Juni 2022 — melayani seluruh Indonesia secara online.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

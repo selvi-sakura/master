@@ -1,0 +1,39 @@
+# ============================================================
+# IndoPanda AI — .gitignore
+# ============================================================
+
+# --- Secrets & Environment ---
+.env*
+!.env.example
+
+# --- Dependencies ---
+node_modules/
+
+# --- Build Output ---
+dist/
+build/
+_out/
+
+# --- OS Files ---
+.DS_Store
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# --- Editor / IDE ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-project
+*.sublime-workspace
+
+# --- Logs ---
+*.log
+npm-debug.log*
+
+# --- Misc ---
+.cache/
+tmp/
+temp/

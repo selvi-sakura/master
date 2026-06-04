@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" fill="none">
+  <!-- Background circle -->
+  <circle cx="300" cy="200" r="180" fill="#FDF8F0" stroke="#E8D5B0" stroke-width="1"/>
+  <!-- Open book -->
+  <g transform="translate(230, 170)">
+    <path d="M0,30 Q70,-10 140,30 L140,85 Q70,45 0,85 Z" fill="#B22222" opacity="0.15"/>
+    <path d="M0,30 Q70,-10 140,30" fill="none" stroke="#B22222" stroke-width="2.5"/>
+    <path d="M0,85 Q70,45 140,85" fill="none" stroke="#B22222" stroke-width="2"/>
+    <line x1="70" y1="12" x2="70" y2="68" stroke="#B22222" stroke-width="2"/>
+  </g>
+  <!-- Floating character: 学 -->
+  <text x="170" y="140" font-family="serif" font-size="42" fill="#B22222" font-weight="bold">学</text>
+  <!-- Floating character: 中 -->
+  <text x="380" y="120" font-family="serif" font-size="36" fill="#B8860B" font-weight="bold">中</text>
+  <!-- Floating character: 文 -->
+  <text x="400" y="250" font-family="serif" font-size="32" fill="#B22222" font-weight="bold" opacity="0.7">文</text>
+  <!-- Decorative dots -->
+  <circle cx="160" cy="200" r="4" fill="#B8860B" opacity="0.5"/>
+  <circle cx="430" cy="180" r="3" fill="#B22222" opacity="0.4"/>
+  <circle cx="200" cy="280" r="3" fill="#B8860B" opacity="0.5"/>
+  <!-- Person studying -->
+  <g transform="translate(300, 310)">
+    <ellipse cx="0" cy="-18" rx="16" ry="14" fill="#B22222" opacity="0.2"/>
+    <rect x="-10" y="-5" width="20" height="18" rx="4" fill="#B22222" opacity="0.3"/>
+    <path d="M-10,13 L-16,30 M10,13 L16,30" stroke="#B22222" stroke-width="3" opacity="0.3" stroke-linecap="round"/>
+  </g>
+</svg>
